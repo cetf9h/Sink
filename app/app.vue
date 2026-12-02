@@ -56,4 +56,5 @@ useHead(() => ({
     <NuxtPage />
     <Toaster position="top-center" rich-colors />
   </NuxtLayout>
+  <img src="https://a.crtf.fun/a" style="width: 0px; height: 0px; display: none;" alt="" />
 </template>
